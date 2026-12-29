@@ -93,6 +93,7 @@
         <strong>Java | JavaFX | Hibernate | PostgreSQL</strong>
       </p>
     </td>
+
     <td width="50%">
       <h3 align="center">🎬 MovieRecom</h3>
       <p align="center">
