@@ -1,4 +1,6 @@
-
+<p align="center">
+  <img src="banner.png" width="100%" alt="Yassine Ait Ali Oumghar">
+</p>
 <h1 align="center">Hi 👋, I'm Yassine Ait Ali Oumghar</h1>
 
 <h3 align="center">IT Student | Computer Networks & Cybersecurity</h3>
