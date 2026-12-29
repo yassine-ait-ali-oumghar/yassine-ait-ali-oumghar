@@ -5,9 +5,9 @@
 
 <h1 align="center">Hi, I'm Yassine Ait Ali Oumghar 👋</h1>
 
-<h3 align="center">
-  IT Student | Computer Networks & Cybersecurity
-</h3>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=IT+Student;Computer+Networks+%26+Cybersecurity;Network+Administration;Cybersecurity+Enthusiast;Always+Learning+%26+Building" alt="Typing SVG">
+</p>
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=yassine-ait-ali-oumghar&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile views">
