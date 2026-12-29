@@ -1,54 +1,62 @@
+
 <p align="center">
   <img src="banner.png" width="100%" alt="Yassine Ait Ali Oumghar">
 </p>
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=00BFFF&center=true&vCenter=true&width=650&lines=IT+Student;Computer+Networks+%26+Cybersecurity;Always+Learning+New+Technologies" alt="Typing SVG" />
-</p>
-<h1 align="center">Hi 👋, I'm Yassine Ait Ali Oumghar</h1>
-
-<h3 align="center">IT Student | Computer Networks & Cybersecurity</h3>
 
 <p align="center">
-  Passionate about technology, networking, cybersecurity and software development.
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=00BFFF&center=true&vCenter=true&width=650&lines=IT+Student;Computer+Networks+%26+Cybersecurity;Always+Learning+New+Technologies" alt="Typing SVG">
 </p>
 
----
+<h2 align="center">👨‍💻 About Me</h2>
 
-## 👨‍💻 About Me
+<p align="center">
+  IT Student specializing in Computer Networks and Cybersecurity.
+  <br>
+  Passionate about networking, information security and technology.
+</p>
 
-- 🎓 IT Student specializing in Computer Networks and Cybersecurity.
+- 🎓 Studying IT, Computer Networks and Cybersecurity.
 - 🌐 Interested in network administration and infrastructure.
-- 🔐 Passionate about cybersecurity and information security.
-- 💻 Exploring software development and programming.
-- 🚀 Always learning and working on technical projects.
-
-## 🛠️ Technical Skills
-
-**Programming Languages**
-- Python
-- Java
-- JavaScript
-- SQL
-
-**Networks & Cybersecurity**
-- Computer Networks
-- Network Administration
-- Cybersecurity Fundamentals
-- Network Security
-
-**Databases**
-- PostgreSQL
-- Oracle
-- Neo4j
-
-**Tools**
-- Git & GitHub
-- Linux
-- VS Code
-- IntelliJ IDEA
+- 🔐 Exploring cybersecurity and network security.
+- 💻 Developing programming and software engineering skills.
+- 🚀 Always learning through practical projects.
 
 ---
 
+<h2 align="center">🛠️ Technical Skills</h2>
+
+<h3 align="center">Programming & Development</h3>
+
 <p align="center">
-  <b>Learning, Building and Securing the Digital World 🔐</b>
+  <img src="https://skillicons.dev/icons?i=python,java,js,django" />
+</p>
+
+<h3 align="center">Databases</h3>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=postgres,oracle,neo4j" />
+</p>
+
+<h3 align="center">Tools & Environment</h3>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=git,github,linux,vscode" />
+</p>
+
+---
+
+<h2 align="center">🌐 Networks & Cybersecurity</h2>
+
+<p align="center">
+  Computer Networking • Network Administration
+  <br>
+  Network Security • Cybersecurity Fundamentals
+</p>
+
+---
+
+<h2 align="center">🎯 My Goal</h2>
+
+<p align="center">
+  Learning, Building and Securing the Digital World 🔐
 </p>
