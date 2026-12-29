@@ -60,31 +60,15 @@
 
 ## 🚀 Featured Projects
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3 align="center">🛡️ NetGuard</h3>
-      <p align="center">
-        JavaFX application for managing network equipment,
-        technicians and incidents.
-      </p>
-      <p align="center">
-        <strong>Java | JavaFX | Hibernate | PostgreSQL</strong>
-      </p>
-    </td>
+### 🛡️ NetGuard
+JavaFX application for managing network equipment, technicians and incidents.
 
-    <td width="50%" valign="top">
-      <h3 align="center">🎬 MovieRecom</h3>
-      <p align="center">
-        Movie recommendation project using Django
-        and a Neo4j graph database.
-      </p>
-      <p align="center">
-        <strong>Python | Django | Neo4j</strong>
-      </p>
-    </td>
-  </tr>
-</table>
+**Tech Stack:** Java | JavaFX | Hibernate | PostgreSQL
+
+### 🎬 MovieRecom
+Garde ici la description actuelle de MovieRecom.
+
+**Tech Stack:** Garde les technologies actuelles de MovieRecom.
 
 ---
 
@@ -118,8 +102,11 @@
 ## 🐍 My GitHub Contributions
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/yassine-ait-ali-oumghar/yassine-ait-ali-oumghar/output/github-contribution-grid-snake-dark.svg"
-       alt="GitHub Contribution Snake">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yassine-ait-ali-oumghar/yassine-ait-ali-oumghar/output/github-contribution-grid-snake-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/yassine-ait-ali-oumghar/yassine-ait-ali-oumghar/output/github-contribution-grid-snake.svg">
+    <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/yassine-ait-ali-oumghar/yassine-ait-ali-oumghar/output/github-contribution-grid-snake.svg">
+  </picture>
 </p>
 
 ---
