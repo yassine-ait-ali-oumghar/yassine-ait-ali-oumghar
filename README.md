@@ -6,11 +6,11 @@
 <h1 align="center">Hi, I'm Yassine Ait Ali Oumghar 👋</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=IT+Student;Computer+Networks+%26+Cybersecurity;Network+Administration;Cybersecurity+Enthusiast;Always+Learning+%26+Building" alt="Typing SVG">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=00B8FF&center=true&vCenter=true&width=800&lines=IT+Student;Computer+Networks+%26+Cybersecurity;Network+Administration;Cybersecurity+Enthusiast;Building+Secure+Networks" alt="Typing SVG">
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=yassine-ait-ali-oumghar&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile views">
+ <img src="https://komarev.com/ghpvc/?username=yassine-ait-ali-oumghar&label=PROFILE%20VIEWS&color=00B8FF&style=for-the-badge&labelColor=0A192F" alt="Profile views">
 </p>
 
 ---
@@ -27,24 +27,23 @@
 
 ## 🛠️ Technical Skills
 
-### Programming Languages & Frameworks
+### 💻 Programming Languages & Frameworks
 
-<p>
-  <img src="https://skillicons.dev/icons?i=python,java,js,django" alt="Programming languages and frameworks">
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,java,js,django&theme=dark" alt="Programming skills">
 </p>
 
-### Databases
+### 🗄️ Databases
 
-<p>
-  <img src="https://skillicons.dev/icons?i=postgres,oracle,neo4j" alt="Databases">
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=postgres,oracle,neo4j&theme=dark" alt="Databases">
 </p>
 
-### Tools & Platforms
+### ⚙️ Tools & Platforms
 
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,linux,vscode" alt="Tools and platforms">
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=git,github,linux,vscode&theme=dark" alt="Tools and platforms">
 </p>
-
 ---
 
 ## 🌐 Networks & Cybersecurity
