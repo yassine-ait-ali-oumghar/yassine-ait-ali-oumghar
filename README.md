@@ -2,16 +2,14 @@
   <img src="banner.png" width="100%" alt="Yassine Ait Ali Oumghar">
 </p>
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=00BFFF&center=true&vCenter=true&width=650&lines=IT+Student;Computer+Networks+%26+Cybersecurity;Always+Learning+New+Technologies" alt="Typing SVG">
-</p>
-
 <h1 align="center">Hi, I'm Yassine Ait Ali Oumghar 👋</h1>
 
-<h3 align="center">IT Student | Computer Networks & Cybersecurity</h3>
+<h3 align="center">
+  IT Student | Computer Networks & Cybersecurity
+</h3>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=yassine-ait-ali-oumghar&label=Profile%20Views&color=00BFFF&style=flat" alt="Profile views">
+  <img src="https://komarev.com/ghpvc/?username=yassine-ait-ali-oumghar&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile views">
 </p>
 
 ---
@@ -28,54 +26,59 @@
 
 ## 🛠️ Technical Skills
 
-### Programming & Development
+### Programming Languages & Frameworks
+
 <p>
   <img src="https://skillicons.dev/icons?i=python,java,js,django" alt="Programming skills">
 </p>
 
 ### Databases
+
 <p>
-  <img src="https://skillicons.dev/icons?i=postgres,oracle,neo4j" alt="Database skills">
+  <img src="https://skillicons.dev/icons?i=postgres,oracle,neo4j" alt="Databases">
 </p>
 
 ### Tools & Platforms
+
 <p>
-  <img src="https://skillicons.dev/icons?i=git,github,linux,vscode" alt="Tools and platforms">
+  <img src="https://skillicons.dev/icons?i=git,github,linux,vscode" alt="Tools">
 </p>
 
 ---
 
 ## 🌐 Networks & Cybersecurity
 
-- Computer Networking
+- Computer Networks
 - Network Administration
-- Network Security
+- Network Infrastructure
 - Cybersecurity Fundamentals
+- Network Security
+- Linux
 
 ---
 
 ## 🚀 Featured Projects
 
-<table align="center">
+<table>
   <tr>
     <td width="50%" valign="top">
       <h3 align="center">🛡️ NetGuard</h3>
       <p align="center">
-        A JavaFX application for managing network equipment, technicians and incidents.
+        JavaFX application for managing network equipment,
+        technicians and incidents.
       </p>
       <p align="center">
-        <strong>Technologies:</strong><br>
-        Java | JavaFX | Hibernate | PostgreSQL
+        <strong>Java | JavaFX | Hibernate | PostgreSQL</strong>
       </p>
     </td>
     <td width="50%" valign="top">
       <h3 align="center">🎬 MovieRecom</h3>
       <p align="center">
-        A movie recommendation project using Django and a Neo4j graph database.
+        Movie recommendation project using Django
+        and a Neo4j graph database.
       </p>
       <p align="center">
-        <strong>Technologies:</strong><br>
-        Python | Django | Neo4j
+        <strong>Python | Django | Neo4j</strong>
       </p>
     </td>
   </tr>
@@ -94,24 +97,34 @@
 ## 📊 GitHub Statistics
 
 <p align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=yassine-ait-ali-oumghar&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub statistics">
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=yassine-ait-ali-oumghar&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages">
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=yassine-ait-ali-oumghar&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub statistics">
+  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=yassine-ait-ali-oumghar&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages">
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=yassine-ait-ali-oumghar&theme=tokyonight&hide_border=true" alt="GitHub streak">
+  <img src="https://streak-stats.demolab.com?user=yassine-ait-ali-oumghar&theme=tokyonight&hide_border=true" alt="GitHub streak">
 </p>
 
 ---
 
-## 📫 Connect With Me
+## 🐍 My GitHub Contributions
 
 <p align="center">
-  <a href="YOUR_LINKEDIN_URL">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
+  <img src="https://raw.githubusercontent.com/yassine-ait-ali-oumghar/yassine-ait-ali-oumghar/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake">
+</p>
+
+---
+
+## 🤝 Connect With Me
+
+<p align="center">
+  <a href="https://github.com/yassine-ait-ali-oumghar">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
   </a>
 </p>
 
+---
+
 <p align="center">
-  <i>Thanks for visiting my profile! Have a great day. 🚀</i>
+  Thanks for visiting my profile! 😊
 </p>
