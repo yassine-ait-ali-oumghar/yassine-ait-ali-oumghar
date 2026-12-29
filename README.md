@@ -1,33 +1,49 @@
 
 <h1 align="center">Hi 👋, I'm Yassine Ait Ali Oumghar</h1>
 
-<h3 align="center">Software Developer | Full Stack Developer</h3>
+<h3 align="center">IT Student | Computer Networks & Cybersecurity</h3>
 
 <p align="center">
-  Welcome to my GitHub profile!
-  <br/>
-  I enjoy building projects, learning new technologies
-  and improving my development skills.
+  Passionate about technology, networking, cybersecurity and software development.
 </p>
 
 ---
 
 ## 👨‍💻 About Me
 
-- 💻 Interested in software and web development.
-- 🌱 Always learning and improving my technical skills.
-- 🚀 Working on personal and academic projects.
-- 🎯 Interested in building useful and practical applications.
+- 🎓 IT Student specializing in Computer Networks and Cybersecurity.
+- 🌐 Interested in network administration and infrastructure.
+- 🔐 Passionate about cybersecurity and information security.
+- 💻 Exploring software development and programming.
+- 🚀 Always learning and working on technical projects.
 
-## 🛠️ Technologies
+## 🛠️ Technical Skills
 
-- **Languages:** Java, Python, JavaScript
-- **Backend:** Django, Express.js
-- **Databases:** PostgreSQL, Neo4j
-- **Tools:** Git, GitHub, VS Code, IntelliJ IDEA
+**Programming Languages**
+- Python
+- Java
+- JavaScript
+- SQL
+
+**Networks & Cybersecurity**
+- Computer Networks
+- Network Administration
+- Cybersecurity Fundamentals
+- Network Security
+
+**Databases**
+- PostgreSQL
+- Oracle
+- Neo4j
+
+**Tools**
+- Git & GitHub
+- Linux
+- VS Code
+- IntelliJ IDEA
 
 ---
 
 <p align="center">
-  <b>Thanks for visiting my profile! ⭐</b>
+  <b>Learning, Building and Securing the Digital World 🔐</b>
 </p>
