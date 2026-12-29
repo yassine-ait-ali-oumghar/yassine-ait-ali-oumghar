@@ -75,6 +75,36 @@
 <p align="center">
   <img
     src="https://github-readme-stats.vercel.app/api/top-langs/?username=yassine-ait-ali-oumghar&layout=compact&theme=tokyonight&hide_border=true"
+    
+---
+
+<h2 align="center">🚀 Featured Projects</h2>
+
+<table align="center">
+  <tr>
+    <td width="50%">
+      <h3 align="center">🛡️ NetGuard</h3>
+      <p align="center">
+        JavaFX application for managing network equipment,
+        technicians and incidents.
+      </p>
+      <p align="center">
+        <strong>Java | JavaFX | Hibernate | PostgreSQL</strong>
+      </p>
+    </td>
+    <td width="50%">
+      <h3 align="center">🎬 MovieRecom</h3>
+      <p align="center">
+        Movie recommendation project using Django
+        and a Neo4j graph database.
+      </p>
+      <p align="center">
+        <strong>Python | Django | Neo4j</strong>
+      </p>
+    </td>
+  </tr>
+</table>
+
     alt="Most Used Languages"
   />
 </p>
