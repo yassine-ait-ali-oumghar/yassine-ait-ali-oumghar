@@ -84,15 +84,15 @@ Garde ici la description actuelle de MovieRecom.
 
 ## 📊 GitHub Statistics
 
-<p align="center">
-  <img height="180em"
-       src="https://github-readme-stats.vercel.app/api?username=yassine-ait-ali-oumghar&show_icons=true&theme=tokyonight&hide_border=true"
-       alt="GitHub statistics">
-</p>
 
 <p align="center">
   <img height="180em"
-       src="https://github-readme-stats.vercel.app/api/top-langs/?username=yassine-ait-ali-oumghar&layout=compact&theme=tokyonight&hide_border=true"
+       src="https://github-stats-extended.vercel.app/api?username=yassine-ait-ali-oumghar&show_icons=true&theme=tokyonight&hide_border=true"
+       alt="GitHub statistics">
+</p>
+<p align="center">
+  <img height="180em"
+       src="https://github-stats-extended.vercel.app/api/top-langs/?username=yassine-ait-ali-oumghar&layout=compact&theme=tokyonight&hide_border=true"
        alt="Most used programming languages">
 </p>
 
@@ -100,6 +100,7 @@ Garde ici la description actuelle de MovieRecom.
   <img src="https://streak-stats.demolab.com?user=yassine-ait-ali-oumghar&theme=tokyonight&hide_border=true"
        alt="GitHub contribution streak">
 </p>
+
 
 ---
 
