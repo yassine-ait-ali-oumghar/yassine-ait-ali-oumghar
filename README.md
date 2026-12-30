@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="./typing-banner.gif" width="100%" alt="Hello World! Je suis Yassine. Marhaba !">
+  <img src="./terminal-welcome.gif" width="100%" alt="Yassine Ait Ali Oumghar — Welcome to my GitHub account">
 </p>
 
 
