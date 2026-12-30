@@ -1,146 +1,105 @@
 <p align="center">
-  <img src="banner.png" width="100%" alt="Bannière de Yassine Ait Ali Oumghar">
+  <img src="banner.png" width="100%" alt="Yassine Ait Ali Oumghar">
 </p>
 
-<h1 align="center">👋 Salut, moi c'est Yassine Ait Ali Oumghar</h1>
+# Yassine Ait Ali Oumghar
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=00B8FF&center=true&vCenter=true&width=800&lines=%C3%89tudiant%20en%20Informatique%3BR%C3%A9seaux%20%26%20Cybers%C3%A9curit%C3%A9%3BAdministration%20R%C3%A9seau%3BInfrastructure%20%26%20S%C3%A9curit%C3%A9%3BJava%20%C2%B7%20Python%20%C2%B7%20Django" alt="Typing SVG">
-</p>
+**Étudiant en informatique — Réseaux & Cybersécurité**
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=yassine-ait-ali-oumghar&label=PROFILE%20VIEWS&color=00B8FF&style=for-the-badge&labelColor=0A192F" alt="Vues du profil">
-</p>
+Je construis des applications backend et web et je développe mes compétences en administration réseau et en sécurité des infrastructures. Mon approche : des projets concrets, du code lisible et une configuration propre, sous Linux autant que possible.
+
+[LinkedIn](https://www.linkedin.com/in/yassine-ait-ali-oumghar/) · [GitHub](https://github.com/yassine-ait-ali-oumghar) · [aitalioumghar@gmail.com](mailto:aitalioumghar@gmail.com)
 
 ---
 
-## 📌 À propos de moi
+## Domaines d'intervention
 
-- 🎓 Étudiant en informatique, spécialisé **réseaux informatiques et cybersécurité**.
-- 🖥️ Passionné par l'**administration réseau**, les infrastructures et le **travail sous Linux**.
-- 💻 Je développe des applications web et desktop pour mettre la théorie en pratique (Java, Python/Django, Laravel, Vue.js).
-- 🔐 Je construis progressivement mes compétences en **sécurité des réseaux** à travers des projets concrets.
-- 📚 Toujours curieux d'apprendre, d'expérimenter et d'améliorer mes projets.
+| Domaine | Compétences |
+| --- | --- |
+| **Réseaux & systèmes** | TCP/IP, administration réseau, gestion d'équipements et d'incidents, Linux, fondamentaux de cybersécurité |
+| **Développement backend** | Java (MVC, Hibernate), Python (Django), PHP (Laravel), API REST |
+| **Développement web** | Vue.js 3, JavaScript, HTML5/CSS3, Bootstrap 5 |
+| **Bases de données** | PostgreSQL, MySQL, Oracle, Neo4j |
+| **Outillage** | Git, GitHub, Maven, Docker, VS Code |
 
----
-
-## 🛠️ Compétences techniques
-
-### Langages & frameworks
+### Stack technique
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=python,java,js,django,laravel,vue,html,css&theme=dark" alt="Langages et frameworks">
 </p>
 
-### Bases de données
-
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=postgresql,mysql,oracle,neo4j&theme=dark" alt="Bases de données">
-</p>
-
-### Outils & plateformes
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=git,github,linux,vscode,docker&theme=dark" alt="Outils et plateformes">
+  <img src="https://skillicons.dev/icons?i=postgresql,mysql,git,github,linux,vscode,docker&theme=dark" alt="Bases de données et outils">
 </p>
 
 ---
 
-## 🔐 Réseaux & Cybersécurité
+## Projets sélectionnés
 
-- Réseaux informatiques (TCP/IP, adressage, routage)
-- Administration et maintenance d'infrastructures réseau
-- Gestion des équipements, techniciens et incidents
-- Fondamentaux de la cybersécurité et sécurité des réseaux
-- Linux, PostgreSQL et bonnes pratiques de configuration
+### [NetGuard](https://github.com/yassine-ait-ali-oumghar/NetGuard) — Gestion d'infrastructure réseau
 
----
+Application console Java (architecture MVC) pour administrer les équipements réseau, les techniciens et les incidents.
 
-## 🚀 Projets vedettes
-
-### 1. [NetGuard](https://github.com/yassine-ait-ali-oumghar/NetGuard)
-
-Application console Java (architecture MVC) pour gérer les **équipements réseau, les techniciens et les incidents**, avec affectation des techniciens, filtre des incidents critiques et import/export CSV.
+- CRUD complet des équipements, techniciens et incidents, avec affectation et filtre des incidents critiques
+- Import/export CSV avec remappage des identifiants de relations
+- Persistance Hibernate/PostgreSQL ; mot de passe de base injecté par variable d'environnement
 
 **Stack :** Java 21 · Hibernate · PostgreSQL · Maven
 
-### 2. [NovaBank — Gestion bancaire](https://github.com/yassine-ait-ali-oumghar/projet-gestion_de_banque-)
+### [NovaBank](https://github.com/yassine-ait-ali-oumghar/projet-gestion_de_banque-) — Gestion bancaire web
 
-Application web de gestion bancaire permettant de gérer comptes et transactions, avec suivi des finances et génération de rapports PDF.
+Application web de gestion de comptes et de transactions avec suivi financier et génération de rapports PDF.
+
+- Gestion des comptes, opérations et historique côté utilisateur
+- Export de documents PDF via ReportLab / xhtml2pdf
+- Interface responsive basée sur Bootstrap 5
 
 **Stack :** Python · Django · MySQL · Bootstrap 5
 
-### 3. [Blog Multi-Utilisateur](https://github.com/yassine-ait-ali-oumghar/projet-blog-multi-utilisateur)
+### [Blog Multi-Utilisateur](https://github.com/yassine-ait-ali-oumghar/projet-blog-multi-utilisateur) — Plateforme de publication
 
-Blog multi-utilisateurs avec backend **Laravel** et interface **Vue.js 3** (SPA), authentification et gestion du contenu.
+Blog multi-utilisateurs combinant une API Laravel et une SPA Vue.js 3.
+
+- Authentification et gestion des utilisateurs
+- Création et administration de contenu via interface SPA
 
 **Stack :** PHP · Laravel · Vue.js 3 · MySQL
 
-### 4. [British Style](https://github.com/yassine-ait-ali-oumghar/British)
+### [British Style](https://github.com/yassine-ait-ali-oumghar/British) — Catalogue & vendeurs
 
-Application web Django pour la gestion des vendeurs et du catalogue de produits, prête à être déployée avec Docker Compose.
+Application Django dédiée à la gestion des vendeurs et du catalogue de produits, prête au déploiement conteneurisé.
+
+- Applications `core` (pages publiques) et `vendor` (gestion des vendeurs)
+- Configuration Docker Compose et jeux de données de démonstration
 
 **Stack :** Python · Django · Docker · Bootstrap 5
 
 <details>
-<summary>📂 Voir aussi mes autres projets</summary>
+<summary>Autres projets</summary>
 
-- [projet-restaurant](https://github.com/yassine-ait-ali-oumghar/projet-restaurant) — Site web de restaurant en HTML, CSS et JavaScript.
-- [atelier_g3_yassine-ait-ali-oumghar](https://github.com/yassine-ait-ali-oumghar/atelier_g3_yassine-ait-ali-oumghar) — Projet de groupe backend en Python.
+- [projet-restaurant](https://github.com/yassine-ait-ali-oumghar/projet-restaurant) — Site de restaurant (carte, réservation, mini-jeux) en HTML/CSS/JavaScript.
+- [atelier_g3_yassine-ait-ali-oumghar](https://github.com/yassine-ait-ali-oumghar/atelier_g3_yassine-ait-ali-oumghar) — Backend e-commerce en Python/Django réalisé en projet de groupe.
 
 </details>
 
 ---
 
-## 🎯 Mon objectif
+## Objectif professionnel
 
-<p align="center">
-  <strong>Apprendre, construire et sécuriser le monde numérique 🔐</strong>
-</p>
+Je recherche une première expérience ou un stage en **administration réseau, ingénierie système ou développement backend**, pour travailler sur des infrastructures réelles et approfondir la sécurité des systèmes et des réseaux.
 
 ---
 
-## 📊 Statistiques GitHub
+## Contact
 
 <p align="center">
-  <img src="https://github-stats-extended.vercel.app/api?username=yassine-ait-ali-oumghar&show_icons=true&theme=tokyonight&hide_border=true" alt="Statistiques GitHub">
-</p>
-
-<p align="center">
-  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=yassine-ait-ali-oumghar&layout=compact&theme=tokyonight&hide_border=true" alt="Langages les plus utilisés">
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=yassine-ait-ali-oumghar&theme=tokyonight&hide_border=true" alt="Série de contributions GitHub">
-</p>
-
----
-
-## 🐍 Mes contributions GitHub
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yassine-ait-ali-oumghar/yassine-ait-ali-oumghar/output/github-contribution-grid-snake-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/yassine-ait-ali-oumghar/yassine-ait-ali-oumghar/output/github-contribution-grid-snake.svg">
-    <img alt="Serpent de contributions GitHub" src="https://raw.githubusercontent.com/yassine-ait-ali-oumghar/yassine-ait-ali-oumghar/output/github-contribution-grid-snake.svg">
-  </picture>
-</p>
-
----
-
-## 🔗 Me contacter
-
-<p align="center">
-  <a href="https://github.com/yassine-ait-ali-oumghar">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
-  </a>
   <a href="https://www.linkedin.com/in/yassine-ait-ali-oumghar/">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
   </a>
-</p>
-
----
-
-<p align="center">
-  Merci de votre visite ! ⭐
+  <a href="https://github.com/yassine-ait-ali-oumghar">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
+  </a>
+  <a href="mailto:aitalioumghar@gmail.com">
+    <img src="https://img.shields.io/badge/Email-555555?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
+  </a>
 </p>
