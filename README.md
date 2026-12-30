@@ -1,8 +1,4 @@
 <p align="center">
-  <img src="banner.png" width="100%" alt="Yassine Ait Ali Oumghar">
-</p>
-
-<p align="center">
   <img src="./terminal-welcome.gif" width="100%" alt="Yassine Ait Ali Oumghar — Welcome to my GitHub account">
 </p>
 
