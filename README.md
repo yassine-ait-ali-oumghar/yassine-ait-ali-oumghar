@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./terminal-welcome.gif" width="100%" alt="Yassine Ait Ali Oumghar — Welcome to my GitHub account">
+  <img src="./ascii-terminal-live.gif" width="100%" alt="Yassine Ait Ali Oumghar — Welcome to my GitHub account">
 </p>
 
 
