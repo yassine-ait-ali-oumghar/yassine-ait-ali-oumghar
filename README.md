@@ -15,28 +15,44 @@ Je construis des applications backend et web et je développe mes compétences e
 
 #### Réseaux & systèmes
 
-TCP/IP · Administration réseau · Gestion d’équipements et d’incidents · Linux · Fondamentaux de cybersécurité
+<p align="center">
+  <img src="https://img.shields.io/badge/TCP%2FIP-3977A8?style=for-the-badge" alt="TCP/IP">
+  <img src="https://img.shields.io/badge/Administration_r%C3%A9seau-316BA5?style=for-the-badge" alt="Administration réseau">
+  <img src="https://img.shields.io/badge/Gestion_d%E2%80%99%C3%A9quipements-4E6680?style=for-the-badge" alt="Gestion d’équipements">
+  <img src="https://img.shields.io/badge/Gestion_d%E2%80%99incidents-B66D32?style=for-the-badge" alt="Gestion d’incidents">
+  <a href="https://www.linux.org/"><img src="https://img.shields.io/badge/Linux-414750?style=for-the-badge&amp;logo=linux&amp;logoColor=white" alt="Linux"></a>
+  <img src="https://img.shields.io/badge/Fondamentaux_de_cybers%C3%A9curit%C3%A9-46639B?style=for-the-badge" alt="Fondamentaux de cybersécurité">
+</p>
 
-#### Langages et frameworks
+#### Langages
 
 <p align="center">
   <a href="https://en.cppreference.com/w/c"><img src="https://img.shields.io/badge/C-555555?style=for-the-badge&amp;logo=c&amp;logoColor=white" alt="C"></a>
   <a href="https://isocpp.org/"><img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&amp;logo=cplusplus&amp;logoColor=white" alt="C++"></a>
-
   <a href="https://www.java.com/"><img src="https://img.shields.io/badge/Java-E76F00?style=for-the-badge&amp;logo=openjdk&amp;logoColor=white" alt="Java"></a>
   <a href="https://www.python.org/"><img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&amp;logo=python&amp;logoColor=white" alt="Python"></a>
   <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"><img src="https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&amp;logo=javascript&amp;logoColor=white" alt="JavaScript"></a>
   <a href="https://www.php.net/"><img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&amp;logo=php&amp;logoColor=white" alt="PHP"></a>
+</p>
+
+#### Backend
+
+<p align="center">
+  <img src="https://img.shields.io/badge/MVC-5B5EA6?style=for-the-badge" alt="MVC">
+  <a href="https://hibernate.org/"><img src="https://img.shields.io/badge/Hibernate-796B43?style=for-the-badge&amp;logo=hibernate&amp;logoColor=white" alt="Hibernate"></a>
   <a href="https://www.djangoproject.com/"><img src="https://img.shields.io/badge/Django-0C4B33?style=for-the-badge&amp;logo=django&amp;logoColor=white" alt="Django"></a>
   <a href="https://laravel.com/"><img src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&amp;logo=laravel&amp;logoColor=white" alt="Laravel"></a>
+  <img src="https://img.shields.io/badge/API_REST-287D83?style=for-the-badge" alt="API REST">
+</p>
+
+#### Web
+
+<p align="center">
   <a href="https://vuejs.org/"><img src="https://img.shields.io/badge/Vue.js-4FC08D?style=for-the-badge&amp;logo=vuedotjs&amp;logoColor=white" alt="Vue.js"></a>
   <a href="https://developer.mozilla.org/en-US/docs/Web/HTML"><img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&amp;logo=html5&amp;logoColor=white" alt="HTML5"></a>
   <a href="https://developer.mozilla.org/en-US/docs/Web/CSS"><img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&amp;logo=css3&amp;logoColor=white" alt="CSS3"></a>
+  <a href="https://getbootstrap.com/"><img src="https://img.shields.io/badge/Bootstrap_5-7952B3?style=for-the-badge&amp;logo=bootstrap&amp;logoColor=white" alt="Bootstrap 5"></a>
 </p>
-
-**Backend** — Java (MVC, Hibernate), Python (Django), PHP (Laravel), API REST.
-
-**Web** — Vue.js 3, JavaScript, HTML5/CSS3, Bootstrap 5.
 
 #### Bases de données
 
@@ -58,8 +74,6 @@ TCP/IP · Administration réseau · Gestion d’équipements et d’incidents ·
   <a href="https://code.visualstudio.com/"><img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&amp;logo=visualstudiocode&amp;logoColor=white" alt="VS Code"></a>
   <a href="https://github.com/"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub"></a>
 </p>
-
----
 
 ## Projets sélectionnés
 
