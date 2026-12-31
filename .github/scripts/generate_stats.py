@@ -87,4 +87,4 @@ svg += ['<path d="M382 207H518" stroke="#30363d" stroke-dasharray="3 4"/>',
 svg.append('</g></svg>')
 out = Path("dist")
 out.mkdir(exist_ok=True)
-(out/"github-stats-animated.svg").write_text("".join(svg), encoding="utf-8")
+(out/"github-stats-puppy.svg").write_text("".join(svg), encoding="utf-8")
