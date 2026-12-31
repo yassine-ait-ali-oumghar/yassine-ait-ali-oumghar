@@ -49,6 +49,8 @@ Je construis des applications backend et web et je développe mes compétences e
   <a href="https://www.mysql.com/"><img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&amp;logo=mysql&amp;logoColor=white" alt="MySQL"></a>
   <a href="https://www.oracle.com/database/"><img src="https://img.shields.io/badge/Oracle-C74634?style=for-the-badge&amp;logo=oracle&amp;logoColor=white" alt="Oracle"></a>
   <a href="https://neo4j.com/"><img src="https://img.shields.io/badge/Neo4j-018BFF?style=for-the-badge&amp;logo=neo4j&amp;logoColor=white" alt="Neo4j"></a>
+  <a href="https://www.mongodb.com/"><img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&amp;logo=mongodb&amp;logoColor=white" alt="MongoDB"></a>
+  <a href="https://redis.io/"><img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&amp;logo=redis&amp;logoColor=white" alt="Redis"></a>
 </p>
 
 #### Outils de développement
