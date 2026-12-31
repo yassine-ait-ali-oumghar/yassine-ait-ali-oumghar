@@ -65,7 +65,7 @@ Je construis des applications backend et web et je développe mes compétences e
   <a href="https://redis.io/"><img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&amp;logo=redis&amp;logoColor=white" alt="Redis"></a>
 </p>
 
-#### Outils de développement
+#### Outils
 
 <p align="center">
   <a href="https://maven.apache.org/"><img src="https://img.shields.io/badge/Maven-C71A36?style=for-the-badge&amp;logo=apachemaven&amp;logoColor=white" alt="Maven"></a>
@@ -73,6 +73,7 @@ Je construis des applications backend et web et je développe mes compétences e
   <a href="https://git-scm.com/"><img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="Git"></a>
   <a href="https://code.visualstudio.com/"><img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&amp;logo=visualstudiocode&amp;logoColor=white" alt="VS Code"></a>
   <a href="https://github.com/"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub"></a>
+  <a href="https://www.netacad.com/cisco-packet-tracer"><img src="https://img.shields.io/badge/Cisco_Packet_Tracer-049FD9?style=for-the-badge" alt="Cisco Packet Tracer"></a>
 </p>
 
 ## Projets sélectionnés
