@@ -2,13 +2,6 @@
   <img src="./ascii-terminal-live.gif" width="100%" alt="Yassine Ait Ali Oumghar — Welcome to my GitHub account">
 </p>
 
-
-# Yassine Ait Ali Oumghar
-
-**Étudiant en informatique — Réseaux & Cybersécurité**
-
-Je construis des applications backend et web et je développe mes compétences en administration réseau et en sécurité des infrastructures. Mon approche : des projets concrets, du code lisible et une configuration propre, sous Linux autant que possible.
-
 ---
 
 ### Stack technique
