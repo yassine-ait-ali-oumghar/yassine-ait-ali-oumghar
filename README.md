@@ -78,6 +78,14 @@ Je construis des applications backend et web et je développe mes compétences e
 
 ## Projets sélectionnés
 
+<table>
+<tr><td width="50%"><a href="https://github.com/yassine-ait-ali-oumghar/NetGuard"><img src="./assets/project-cards/netguard.svg" alt="NetGuard" width="100%"></a></td><td width="50%"><a href="https://github.com/yassine-ait-ali-oumghar/projet-gestion_de_banque-"><img src="./assets/project-cards/novabank.svg" alt="NovaBank" width="100%"></a></td></tr>
+<tr><td width="50%"><a href="https://github.com/yassine-ait-ali-oumghar/projet-blog-multi-utilisateur"><img src="./assets/project-cards/blog.svg" alt="Blog Multi-Utilisateur" width="100%"></a></td><td width="50%"><a href="https://github.com/yassine-ait-ali-oumghar/British"><img src="./assets/project-cards/british.svg" alt="British Style" width="100%"></a></td></tr>
+</table>
+
+<details>
+<summary>Détails et autres projets</summary>
+
 ### [NetGuard](https://github.com/yassine-ait-ali-oumghar/NetGuard) — Gestion d'infrastructure réseau
 
 Application console Java (architecture MVC) pour administrer les équipements réseau, les techniciens et les incidents.
@@ -125,6 +133,8 @@ Application Django dédiée à la gestion des vendeurs et du catalogue de produi
 </details>
 
 ---
+
+</details>
 
 ## Objectif professionnel
 
