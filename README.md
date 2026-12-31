@@ -141,6 +141,12 @@ Je recherche une première expérience ou un stage en **administration réseau, 
   </picture>
 </p>
 
+## Statistiques GitHub
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/yassine-ait-ali-oumghar/yassine-ait-ali-oumghar/stats-output/github-stats-animated.svg" alt="Statistiques GitHub animées" width="100%">
+</p>
+
 ## Contact
 
 <p align="center">
