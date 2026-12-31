@@ -28,6 +28,9 @@ Je construis des applications backend et web et je développe mes compétences e
 #### Langages et frameworks
 
 <p align="center">
+  <a href="https://en.cppreference.com/w/c"><img src="https://img.shields.io/badge/C-555555?style=for-the-badge&amp;logo=c&amp;logoColor=white" alt="C"></a>
+  <a href="https://isocpp.org/"><img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&amp;logo=cplusplus&amp;logoColor=white" alt="C++"></a>
+
   <a href="https://www.java.com/"><img src="https://img.shields.io/badge/Java-E76F00?style=for-the-badge&amp;logo=openjdk&amp;logoColor=white" alt="Java"></a>
   <a href="https://www.python.org/"><img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&amp;logo=python&amp;logoColor=white" alt="Python"></a>
   <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"><img src="https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&amp;logo=javascript&amp;logoColor=white" alt="JavaScript"></a>
