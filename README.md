@@ -13,17 +13,11 @@ Je construis des applications backend et web et je développe mes compétences e
 
 ---
 
-## Domaines d'intervention
-
-| Domaine | Compétences |
-| --- | --- |
-| **Réseaux & systèmes** | TCP/IP, administration réseau, gestion d'équipements et d'incidents, Linux, fondamentaux de cybersécurité |
-| **Développement backend** | Java (MVC, Hibernate), Python (Django), PHP (Laravel), API REST |
-| **Développement web** | Vue.js 3, JavaScript, HTML5/CSS3, Bootstrap 5 |
-| **Bases de données** | PostgreSQL, MySQL, Oracle, Neo4j |
-| **Outillage** | Git, GitHub, Maven, Docker, VS Code |
-
 ### Stack technique
+
+#### Réseaux & systèmes
+
+TCP/IP · Administration réseau · Gestion d’équipements et d’incidents · Linux · Fondamentaux de cybersécurité
 
 #### Langages et frameworks
 
@@ -41,6 +35,10 @@ Je construis des applications backend et web et je développe mes compétences e
   <a href="https://developer.mozilla.org/en-US/docs/Web/HTML"><img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&amp;logo=html5&amp;logoColor=white" alt="HTML5"></a>
   <a href="https://developer.mozilla.org/en-US/docs/Web/CSS"><img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&amp;logo=css3&amp;logoColor=white" alt="CSS3"></a>
 </p>
+
+**Backend** — Java (MVC, Hibernate), Python (Django), PHP (Laravel), API REST.
+
+**Web** — Vue.js 3, JavaScript, HTML5/CSS3, Bootstrap 5.
 
 #### Bases de données
 
@@ -60,6 +58,7 @@ Je construis des applications backend et web et je développe mes compétences e
   <a href="https://www.docker.com/"><img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&amp;logo=docker&amp;logoColor=white" alt="Docker"></a>
   <a href="https://git-scm.com/"><img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="Git"></a>
   <a href="https://code.visualstudio.com/"><img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&amp;logo=visualstudiocode&amp;logoColor=white" alt="VS Code"></a>
+  <a href="https://github.com/"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub"></a>
 </p>
 
 ---
