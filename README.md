@@ -9,8 +9,6 @@
 
 Je construis des applications backend et web et je développe mes compétences en administration réseau et en sécurité des infrastructures. Mon approche : des projets concrets, du code lisible et une configuration propre, sous Linux autant que possible.
 
-[LinkedIn](https://www.linkedin.com/in/yassine-ait-ali-oumghar/) · [GitHub](https://github.com/yassine-ait-ali-oumghar) · [aitalioumghar@gmail.com](mailto:aitalioumghar@gmail.com)
-
 ---
 
 ### Stack technique
